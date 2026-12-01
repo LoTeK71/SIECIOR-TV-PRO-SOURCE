@@ -2,7 +2,7 @@
 
 Android TV streaming application for Enigma2 receivers.
 
-## Version 0.1.34 - Community Beta
+## Version 0.1.35 - CLASSIC Community Beta
 
 - Live TV streaming
 - Channel and bouquet navigation
