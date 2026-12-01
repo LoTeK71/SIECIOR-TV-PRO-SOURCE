@@ -7708,7 +7708,7 @@ class EnigmaTVApp(App):
 
         expected_url = (
             "https://github.com/LoTeK71/"
-            "SIECIOR-TV-PRO/releases/download/"
+            "SIECIOR-TV-PRO-SOURCE/releases/download/"
             f"v{tag}/{expected_name}"
         )
 
