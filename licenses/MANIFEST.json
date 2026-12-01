@@ -1,0 +1,192 @@
+[
+  {
+    "file": "native/Python/LICENSE",
+    "sha256": "b0e25a78cffb43f4d92de8b61ccfa1f1f98ecbc22330b54b5251e7b6ba010231",
+    "bytes": 13804
+  },
+  {
+    "file": "native/Kivy/LICENSE",
+    "sha256": "f8b1bd65acc9555b0d207c86b334ae6edd40155dda68fdb8d8d6d2aff324e70d",
+    "bytes": 1094
+  },
+  {
+    "file": "native/PyJNIus/LICENSE",
+    "sha256": "1b13f60e33d18e41ac21dab8b5198d49eb023aac9415198e45722da9f5baf051",
+    "bytes": 1094
+  },
+  {
+    "file": "native/OpenSSL/LICENSE.txt",
+    "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+    "bytes": 10175
+  },
+  {
+    "file": "native/SQLite/LICENSE.md",
+    "sha256": "a7a58d6022c090c528e3167026167b3141d682efc6a3c188b473ba59f1788fc7",
+    "bytes": 3864
+  },
+  {
+    "file": "native/libffi/LICENSE",
+    "sha256": "a61d06e8f7be57928e71e800eb9273b05cb8868c484108afe41e4305bb320dde",
+    "bytes": 1132
+  },
+  {
+    "file": "native/SDL2/LICENSE.txt",
+    "sha256": "97f35b302b361680ec1e891e95d2d52097bb95abff361434916d99dc1305f127",
+    "bytes": 884
+  },
+  {
+    "file": "native/SDL2_image/LICENSE.txt",
+    "sha256": "a0e8ce06504966e45088ee1cc7583cc8af9aac615d4cf56d47d847da9cb15139",
+    "bytes": 878
+  },
+  {
+    "file": "native/SDL2_mixer/LICENSE.txt",
+    "sha256": "1852c8549e3d154687197d46abababd3e8faae035f19991b2ca850fa3a43ad57",
+    "bytes": 878
+  },
+  {
+    "file": "native/SDL2_ttf/LICENSE.txt",
+    "sha256": "a0e8ce06504966e45088ee1cc7583cc8af9aac615d4cf56d47d847da9cb15139",
+    "bytes": 878
+  },
+  {
+    "file": "python-packages/Kivy-2.3.1.dist-info/LICENSE",
+    "sha256": "f8b1bd65acc9555b0d207c86b334ae6edd40155dda68fdb8d8d6d2aff324e70d",
+    "bytes": 1094
+  },
+  {
+    "file": "python-packages/certifi-2026.11.20.dist-info/licenses/LICENSE",
+    "sha256": "e93716da6b9c0d5a4a1df60fe695b370f0695603d21f6f83f053e42cfc10caf7",
+    "bytes": 989
+  },
+  {
+    "file": "python-packages/chardet-7.7.0.dist-info/licenses/LICENSE",
+    "sha256": "0d4cf67e7a26e9957b8948e7dfc0e380e61b427a94b061e618889aba89bb9616",
+    "bytes": 641
+  },
+  {
+    "file": "python-packages/charset_normalizer-3.5.3.dist-info/licenses/LICENSE",
+    "sha256": "6d0d41bfe170ac6c7dc248c9a63e254d0fb45a60d50a8257d0af92c6e249b887",
+    "bytes": 1071
+  },
+  {
+    "file": "python-packages/filetype-1.2.0.dist-info/LICENSE",
+    "sha256": "8e44e2aa35b371bdcc856bcf0d2442a410dd55fde66b0dfc2fcdf076d97946ac",
+    "bytes": 1082
+  },
+  {
+    "file": "python-packages/idna-3.20.dist-info/licenses/LICENSE.md",
+    "sha256": "1a9a4f0e3d479a27240ddd59a9137a66ab4a0f9dfdc8ca6188cc0bfd85187f04",
+    "bytes": 1541
+  },
+  {
+    "file": "python-packages/pyjnius-1.7.0.dist-info/licenses/LICENSE",
+    "sha256": "1b13f60e33d18e41ac21dab8b5198d49eb023aac9415198e45722da9f5baf051",
+    "bytes": 1094
+  },
+  {
+    "file": "python-packages/requests-2.34.2.dist-info/licenses/LICENSE",
+    "sha256": "09e8a9bcec8067104652c168685ab0931e7868f9c8284b66f5ae6edae5f1130b",
+    "bytes": 10142
+  },
+  {
+    "file": "python-packages/requests-2.34.2.dist-info/licenses/NOTICE",
+    "sha256": "f5110972dedad2b4e9d314518daf3b7d72d6e02e499acd802181de6f74571dcc",
+    "bytes": 38
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+    "sha256": "ade78d04982d69972d444a8e14a94f87a2334dd3855cc80348ea8e240aa0df2d",
+    "bytes": 7634
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+    "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "bytes": 1023
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/importlib_metadata-8.7.1.dist-info/licenses/LICENSE",
+    "sha256": "458502e12d97bbf64438606a20044aa85eb05fb0a8a807bb35dbec253fd1fc04",
+    "bytes": 10278
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/jaraco.text-4.0.0.dist-info/LICENSE",
+    "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "bytes": 1023
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/jaraco_context-6.1.0.dist-info/licenses/LICENSE",
+    "sha256": "9755a18519666e5f0f4cae3daad3d7012bcae48a600b31237d75e9fe134e6683",
+    "bytes": 1076
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/jaraco_functools-4.4.0.dist-info/licenses/LICENSE",
+    "sha256": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+    "bytes": 1076
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/more_itertools-10.8.0.dist-info/licenses/LICENSE",
+    "sha256": "09f1c8c9e941af3e584d59641ea9b87d83c0cb0fd007eb5ef391a7e2643c1a46",
+    "bytes": 1053
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE",
+    "sha256": "cad1ef5bd340d73e074ba614d26f7deaca5c7940c3d8c34852e65c4909686c48",
+    "bytes": 197
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+    "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+    "bytes": 10174
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/packaging-26.3.dist-info/licenses/LICENSE.BSD",
+    "sha256": "b70e7e9b742f1cc6f948b34c16aa39ffece94196364bc88ff0d2180f0028fac5",
+    "bytes": 1344
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/platformdirs-4.4.0.dist-info/licenses/LICENSE",
+    "sha256": "29e0fd62e929850e86eb28c3fdccf0cefdf4fa94879011cffb3d0d4bed6d4db6",
+    "bytes": 1089
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/tomli-2.4.0.dist-info/licenses/LICENSE",
+    "sha256": "b80816b0d530b8accb4c2211783790984a6e3b61922c2b5ee92f3372ab2742fe",
+    "bytes": 1072
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/wheel-0.46.3.dist-info/licenses/LICENSE.txt",
+    "sha256": "30c23618679108f3e8ea1d2a658c7ca417bdfc891c98ef1a89fa4ff0c9828654",
+    "bytes": 1107
+  },
+  {
+    "file": "python-packages/setuptools/_vendor/zipp-3.23.0.dist-info/licenses/LICENSE",
+    "sha256": "5a57cb4db85e2a2dd88c290628908add57e3451449e0a9a71fdfb38776fd759d",
+    "bytes": 1076
+  },
+  {
+    "file": "python-packages/setuptools/config/NOTICE",
+    "sha256": "2dddf08818297a3b89d43d95ff659d8da85741108c9136dfa3a4d856c0623bd8",
+    "bytes": 493
+  },
+  {
+    "file": "python-packages/setuptools/config/_validate_pyproject/NOTICE",
+    "sha256": "09c9bcea95ca086f8bc5bed174e40bc835b297d40fb5f86bbbb570fe0a5581a7",
+    "bytes": 18737
+  },
+  {
+    "file": "python-packages/setuptools-84.2.1.dist-info/licenses/LICENSE",
+    "sha256": "86da0f01aeae46348a3c3d465195dc1ceccde79f79e87769a64b8da04b2a4741",
+    "bytes": 1023
+  },
+  {
+    "file": "python-packages/six-1.17.0.dist-info/LICENSE",
+    "sha256": "4375ba20e2b9c6c4e7cad2940a628fd90e95cc3d50ee92aae755715d8ba1fbd0",
+    "bytes": 1066
+  },
+  {
+    "file": "python-packages/urllib3-2.8.0.dist-info/licenses/LICENSE.txt",
+    "sha256": "130e3a64d5fdd5d096a752694634a7d9df284469de86e5732100268041e3d686",
+    "bytes": 1093
+  }
+]

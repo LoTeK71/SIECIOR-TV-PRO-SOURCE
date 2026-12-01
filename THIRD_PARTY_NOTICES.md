@@ -1,0 +1,42 @@
+# Third-party notices
+
+## Original application
+
+Original MIT copyright and permission notices:
+LICENSE-MIT.
+
+## VideoLAN LibVLC Android 3.7.8
+
+Maven:
+org.videolan.android:libvlc-all:3.7.8
+
+Declared Maven license: LGPL 2.1.
+
+Upstream:
+https://code.videolan.org/videolan/libvlcjni
+
+Android release:
+https://code.videolan.org/videolan/vlc-android
+
+Tag: libvlc-3.7.8
+
+Android revision:
+2ddfc41b3fbb07c29a79d08db0f14f73f663e18e
+
+JNI revision:
+0c32e70aff29b01a67f5c734f9f7fd72070bbe7b
+
+VLC base revision:
+84177b2273abc5c4300234e6e18b55a4d2dd5a03
+
+Native binary revision identifier:
+591f2e1906
+
+Official source configuration includes additional patches.
+Complete binary corresponding-source verification is pending.
+
+## Other components
+
+Available license texts are included in licenses/.
+
+All third-party components retain their respective licenses.
