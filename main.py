@@ -39,7 +39,7 @@ if platform not in ("android", "ios"):
     Window.minimum_width = 960
     Window.minimum_height = 540
 
-APP_VERSION = "0.1.34"
+APP_VERSION = "0.1.35"
 
 DEFAULT_E2I_PROXY_PORT = "8099"
 E2I_HOST_LABELS = {
@@ -7679,7 +7679,7 @@ class EnigmaTVApp(App):
         threading.Thread(target=self._check_updates_worker, daemon=True).start()
 
     def _check_updates_worker(self):
-        url = "https://api.github.com/repos/LoTeK71/SIECIOR-TV-PRO/releases/latest"
+        url = "https://api.github.com/repos/LoTeK71/SIECIOR-TV-PRO-SOURCE/releases/latest"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "SIECIOR-TV-PRO"})
             with _urlopen_https(req, timeout=12) as r:
